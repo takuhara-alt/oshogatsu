@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>あけまして おめでとう 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" id="sky" aria-hidden="true"></div>
+
+  <main class="page">
+    <header class="hero">
+      <p class="kicker">令和九年 丁未</p>
+      <h1>あけまして おめでとう</h1>
+      <p class="lead">年明けまでの時間を数えながら、今年最初のおみくじを引いてみてください。</p>
+      <div class="kadomatsu" aria-hidden="true">
+        <span class="bamboo short"></span>
+        <span class="bamboo"></span>
+        <span class="bamboo short"></span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <section class="panel" aria-labelledby="countdown-title">
+        <h2 id="countdown-title">年明けカウントダウン</h2>
+        <p>2027年1月1日 0時（日本時間）までの残り時間です。</p>
+        <div class="countdown" aria-hidden="true">
+          <div class="unit">
+            <strong id="days">--</strong>
+            <span>日</span>
+          </div>
+          <div class="unit">
+            <strong id="hours">--</strong>
+            <span>時間</span>
+          </div>
+          <div class="unit">
+            <strong id="minutes">--</strong>
+            <span>分</span>
+          </div>
+          <div class="unit">
+            <strong id="seconds">--</strong>
+            <span>秒</span>
+          </div>
+        </div>
+        <p id="year-message" class="year-message" hidden>あけましておめでとうございます</p>
+        <p id="countdown-live" class="visually-hidden" aria-live="polite"></p>
+      </section>
+
+      <section class="panel" aria-labelledby="omikuji-title">
+        <h2 id="omikuji-title">お正月おみくじ</h2>
+        <p>筒を押すか、下のボタンから引けます。結果は今日一日保存されます。</p>
+        <div class="omikuji-box">
+          <button type="button" class="cylinder" id="cylinder" aria-label="おみくじの筒を振る">
+            <span class="cylinder-body" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="draw-btn" id="draw-btn">おみくじを引く</button>
+          <article class="fortune" id="fortune" hidden aria-live="polite">
+            <p class="rank" id="fortune-rank"></p>
+            <p class="theme" id="fortune-theme"></p>
+            <p class="advice" id="fortune-advice"></p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <p class="note">よいお年をお迎えください。</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
